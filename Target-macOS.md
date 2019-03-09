@@ -1,4 +1,6 @@
-PCILeech is able to target macOS prior or equal to macOS Sierra. PCILeech is not able to target macOS High Sierra or later.
+## Target operating system: macOS
+
+PCILeech is able to target macOS prior or equal to macOS Sierra. **PCILeech is not able to target macOS High Sierra or later.**
 
 By default macOS protects itself with Vt-d, preventing DMA attacks. There is however a setting in recovery mode, which is accessible by anyone unless a firmware password is set, do disable the Vt-d DMA protections. This setting has been removed in macOS High Sierra and as a result PCILeech no longer supports macOS High Sierra.
 
@@ -8,7 +10,9 @@ Apple have further information about [how to disable Vt-d](https://developer.app
 
 Macs are most conveniently targeted by connecting PCILeech to the Thunderbolt or Thunderbolt3 ports of the mac with various adapters.
 
-**Examples:**
+***
+
+### Examples:
 
 Load macOS kernel module:
 * ` pcileech.exe kmdload -kmd macos `

@@ -10,25 +10,17 @@ Please find a pre-compiled binary version of pcileech in the [latest release](ht
 
 ***
 
-### Required Drivers (USB3380 Hardware):
+### Required Drivers (FPGA / USB3380 Hardware):
 
-When using USB3380 hardware one must have libusb installed. Libusb is installed on most modern systems so this should not be a cause of concern. PCILeech should work out of the box on 64-bit Linux systems. If libusb is missing please install it by running (as root): `apt-get install libusb-1.0-0`.
+When using FPGA or USB3380 hardware one must have libusb installed. Libusb is installed on most modern systems so this should not be a cause of concern. PCILeech should work out of the box on 64-bit Linux systems. If libusb is missing please install it by running (as root): `apt-get install libusb-1.0-0`.
 
-Normally, PCILeech must be run as root when using USB3380 hardware.
-
-### Required Drivers (FPGA Hardware):
-
-When using FPGA based hardware over USB a custom kernel driver must be installed. The kernel driver is used to provide an open source high-performance interface for PCILeech to be able to communicate with FT601 USB3 hardware. The manufacturer libftd3xx binary-only user-mode library is currently not supported due to problematic performance and other bugs manifesting when using PCILeech.
-
-Download kernel driver/module sources from [https://github.com/enjoy-digital/pcie_injector](https://github.com/enjoy-digital/pcie_injector). Please find the kernel module in the drivers/ft60x directory. Move into that directory then build the kernel module by running `make`. If successful load the kernel module by running (as root): `insmod ft60x.ko`. Once an FT601 USB3 device is inserted the driver will create a device object in _/dev/_ named ft60x[0-3] that PCILeech will use automatically. Please note that PCILeech must have read/write access to this device object. If running PCILeech as non-root please change permissions by: `chmod a+rw /dev/ft60x*`.
-
-If not wishing to change file permissions every time the device is connected please install the udev rule supplied by running (as root): `cp 51-ft60x.rules /etc/udev/rules.d/`.
+Normally, PCILeech must be run as root when using FPGA / USB3380 hardware.
 
 ***
 
 ### Building PCILeech:
 
-To compile for Linux make sure the dependencies are met my running: `apt-get install libusb-1.0-0-dev pkg-config`.
+To compile for Linux make sure the dependencies are met by running: `apt-get install libusb-1.0-0-dev pkg-config`.
 
 Also ensure that the `leechcore.so` file exists within the _pcileech/files_ directory. If it does not exist please first build [LeechCore](https://github.com/ufrisk/LeechCore) and copy the resulting `leechcore.so` file to the _pcileech/files_ directory.
 

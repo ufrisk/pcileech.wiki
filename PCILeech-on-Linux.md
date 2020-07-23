@@ -6,7 +6,7 @@ NB! Mount functionality including mounting file systems of target computers is W
 
 It is possible to run PCILeech on 64-bit Linux systems.
 
-Please find a pre-compiled binary version of pcileech in the [latest release](https://github.com/ufrisk/pcileech/releases/latest) in the PCILeech repo. Please note that PCILeech is dependent on the [LeechCore](https://github.com/ufrisk/LeechCore) library. The required `leechcore.so` is co-bundled in the binary release.
+Please find a pre-compiled binary version of pcileech in the [latest release](https://github.com/ufrisk/pcileech/releases/latest) in the PCILeech repo. Please note that PCILeech is dependent on the [LeechCore](https://github.com/ufrisk/LeechCore) library. The required `leechcore.so` is co-bundled in the binary release. PCILeech may also, dependent on the memory acquisition method, depend on LeechCore plugins and drivers from the [LeechCore-plugins](https://github.com/ufrisk/LeechCore-plugins) project.
 
 ***
 

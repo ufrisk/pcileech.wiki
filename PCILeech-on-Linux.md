@@ -4,9 +4,11 @@ This section is about running PCILeech on Linux. For more information about targ
 
 NB! Mount functionality including mounting file systems of target computers is Windows only feature at the moment. If you require the mount functionality please look into running [PCILeech on Windows](https://github.com/ufrisk/pcileech/wiki/PCILeech-on-Windows).
 
-It is possible to run PCILeech on 64-bit Linux systems.
+It is possible to run PCILeech on 64-bit Linux systems; and pre-built packages exist for x64 and ARM64 (RPi4).
 
-Please find a pre-compiled binary version of pcileech in the [latest release](https://github.com/ufrisk/pcileech/releases/latest) in the PCILeech repo. Please note that PCILeech is dependent on the [LeechCore](https://github.com/ufrisk/LeechCore) library. The required `leechcore.so` is co-bundled in the binary release. PCILeech may also, dependent on the memory acquisition method, depend on LeechCore plugins and drivers from the [LeechCore-plugins](https://github.com/ufrisk/LeechCore-plugins) project.
+PCILeech package dependencies: `sudo apt-get install make gcc pkg-config libusb-1.0 fuse openssl lz4`
+
+Please find a pre-compiled binary version of pcileech in the [latest release](https://github.com/ufrisk/pcileech/releases/latest) in the PCILeech repo. Please note that PCILeech is dependent on the [LeechCore](https://github.com/ufrisk/LeechCore) library. The required `leechcore.so` and `vmm.so` libraries are co-bundled in the binary release.
 
 ***
 
@@ -20,9 +22,9 @@ Normally, PCILeech must be run as root when using FPGA / USB3380 hardware.
 
 ### Building PCILeech:
 
-To compile for Linux make sure the dependencies are met by running: `apt-get install libusb-1.0-0-dev pkg-config`.
+To compile for Linux make sure the dependencies are met by running: `sudo apt-get install make gcc pkg-config libusb-1.0 libusb-1.0-0-dev fuse libfuse-dev openssl libssl-dev lz4 liblz4-dev`.
 
-Also ensure that the `leechcore.so` file exists within the _pcileech/files_ directory. If it does not exist please first build [LeechCore](https://github.com/ufrisk/LeechCore) and copy the resulting `leechcore.so` file to the _pcileech/files_ directory.
+Also ensure that the `leechcore.so` and `vmm.so` libraries exists within the _pcileech/files_ directory. If it does not exist please first build [LeechCore](https://github.com/ufrisk/LeechCore) and [MemProcFS](https://github.com/ufrisk/MemProcFS) and copy the resulting `leechcore.so` and `vmm.so` files to the _pcileech/files_ directory.
 
 To build PCILeech move into the _pcileech/pcileech_ directory and execute: `make`. The resulting binary `pcileech` will be placed alongside shellcode modules and configuration files in the _pcileech/files_ directory after a successful build.
 

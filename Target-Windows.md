@@ -17,7 +17,7 @@ Load a kernel module into Windows 10. Compatible with VBS/VTL0 only if "Protecti
 * ` pcileech kmdload -kmd WIN10_X64 `
 
 Load a kernel module into Windows 10. Compatible with VBS/VTL0 only if "Protection of Code Integrity" is not enabled. This requires the windows-only [`vmm.dll`](https://github.com/ufrisk/MemProcFS/releases/latest) from [MemProcFS](https://github.com/ufrisk/MemProcFS) to exist alongside PCILeech.
-* ` pcileech.exe kmdload -kmd WIN10_X64_2 `
+* ` pcileech.exe kmdload -kmd WIN10_X64_3 `
 
 Load a kernel module into Windows 10 by targeting the page table of the ntfs.sys driver signed on 2016-03-29.
 * ` pcileech kmdload -kmd win10x64_ntfs_20160329 -pt `

@@ -26,7 +26,7 @@ To use the mount functionality including:
 - Mount target computer live RAM as file.
 - The Memory Process File System.
 
-The Dokany file system library must be installed. Please download and install the latest stable version of Dokany at: https://github.com/dokan-dev/dokany/releases/latest
+The Dokany file system library must be installed. Please download and install the latest stable version of Dokany version 2 at: https://github.com/dokan-dev/dokany/releases/latest
 
 ***
 

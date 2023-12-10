@@ -6,7 +6,7 @@ NB! Mount functionality including mounting file systems of target computers is W
 
 It is possible to run PCILeech on 64-bit Linux systems; and pre-built packages exist for x64 and ARM64 (RPi4).
 
-PCILeech package dependencies: `sudo apt-get install make gcc pkg-config libusb-1.0 fuse openssl lz4`
+PCILeech package dependencies: `sudo apt-get install make gcc pkg-config libusb-1.0 libfuse2 openssl lz4`
 
 Please find a pre-compiled binary version of pcileech in the [latest release](https://github.com/ufrisk/pcileech/releases/latest) in the PCILeech repo. Please note that PCILeech is dependent on the [LeechCore](https://github.com/ufrisk/LeechCore) library. The required `leechcore.so` and `vmm.so` libraries are co-bundled in the binary release.
 
@@ -22,7 +22,7 @@ Normally, PCILeech must be run as root when using FPGA / USB3380 hardware.
 
 ### Building PCILeech:
 
-To compile for Linux make sure the dependencies are met by running: `sudo apt-get install make gcc pkg-config libusb-1.0 libusb-1.0-0-dev fuse libfuse-dev openssl libssl-dev lz4 liblz4-dev`.
+To compile for Linux make sure the dependencies are met by running: `sudo apt-get install make gcc pkg-config libusb-1.0 libusb-1.0-0-dev libfuse2 libfuse-dev openssl libssl-dev lz4 liblz4-dev`.
 
 Also ensure that the `leechcore.so` and `vmm.so` libraries exists within the _pcileech/files_ directory. If it does not exist please first build [LeechCore](https://github.com/ufrisk/LeechCore) and [MemProcFS](https://github.com/ufrisk/MemProcFS) and copy the resulting `leechcore.so` and `vmm.so` files to the _pcileech/files_ directory.
 

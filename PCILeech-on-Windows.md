@@ -17,7 +17,7 @@ The Google Android USB driver also have to be installed if USB3380 hardware is u
 
 ### Required Drivers (FPGA Hardware):
 
-FTDI drivers have to be installed if FPGA is used with FT601 USB3 addon card. FTDI drivers will installed automatically on Windows from Windows Update at first connection. PCILeech also requires 64-bit [`FTD3XX.dll`](https://www.ftdichip.com/Drivers/D3XX/FTD3XXLibrary_v1.3.0.4.zip) which must be downloaded from FTDI and placed alongside `pcileech.exe`.
+FTDI drivers have to be installed if FPGA is used with FT601 USB3 addon card. FTDI drivers will installed automatically on Windows from Windows Update at first connection. PCILeech also requires 64-bit [`FTD3XX.dll`](https://ftdichip.com/wp-content/uploads/2023/11/FTD3XXLibrary_v1.3.0.8.zip) which must be downloaded from FTDI and placed alongside `pcileech.exe`.
 
 ### Required Drivers - File System:
 
